@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/7db59cd3-490d-4b3e-83d5-1a0c6575f25e)
+![image](https://github.com/user-attachments/assets/ab342fd9-082d-4b09-9849-2f3fde35adc8)
 
 ## Frontend
 
