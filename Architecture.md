@@ -1,5 +1,7 @@
 ![image](https://github.com/user-attachments/assets/7db59cd3-490d-4b3e-83d5-1a0c6575f25e)
 
+## Frontend
+
 ### React Component: 
 This application based in React and support for one component. Have two screens initials and the call component of phaser
 and WebSocketContext contain component phaser.
@@ -14,6 +16,9 @@ The implementation functions adds are:
 
 ### WebSocketContext:
 This connects, send, close and control of errors with the connection server for Endpoint [ws:domain/play](#).
+
+
+## Backend
 
 ### AmongEndPoint:
 This is the component that keep the connection, because is here where is the websocket.
